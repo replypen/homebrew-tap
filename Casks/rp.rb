@@ -8,25 +8,25 @@ cask "rp" do
     end
   end
 
-  version "1.95.0"
+  version "1.96.0"
 
   on_macos do
     on_arm do
-      sha256 "1b548d47f3ffc5b0e9fcd6db7363bbbd42be1731917850555ba5b4b53e9751f0"
+      sha256 "255fc23121177fc4afd2e4b7186eab85a9b3f3bba959fda4da5c989d60471f2c"
       url "https://github.com/replypen/replypen-cli/releases/download/v#{version}/rp_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "10dbdf4d6c046beffa3a835b98711e498db375b60a209d09dd09210616e0f7ec"
+      sha256 "fa6a3a771ec0e4e3e75a1f4433377c65d8c7b32ec394622e67870f6af9840371"
       url "https://github.com/replypen/replypen-cli/releases/download/v#{version}/rp_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "0fd12f296a522d54857fe306c8b54410d13cdffe5764a100e12d3843d76ded55"
+      sha256 "feeca8a1bda6a3076c819d997d635013e28c9f537df580c8093b694d4d87962d"
       url "https://github.com/replypen/replypen-cli/releases/download/v#{version}/rp_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3eceb099feb4e47b2edb4af524168ebf2922fe5aaa2e0444812a24b5c7bcb6e6"
+      sha256 "a516f1b9e98055006457fbb71cb30f9cb285a9f4bb6c00b5c68a3c0c1d849afa"
       url "https://github.com/replypen/replypen-cli/releases/download/v#{version}/rp_#{version}_linux_amd64.tar.gz"
     end
   end
